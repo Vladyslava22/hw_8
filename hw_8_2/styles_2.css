@@ -1,0 +1,25 @@
+.cards {
+    width: 1180px;
+    height: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 64px;
+    margin-left: 130px;
+    margin-right: 130px;
+    gap:32px;
+}
+.card img {
+    width: 160px;
+    height: 160px;
+    border-radius: 100px;
+}
+.card p {
+    width: 272px;
+    height: 66px;
+    opacity: 1;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    color: #7687A1;
+}
